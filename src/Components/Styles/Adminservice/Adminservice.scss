@@ -1,0 +1,140 @@
+@use "../Ui/Veriable.scss" as *;
+
+.adminservice {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    h2 {
+        font-size: $fs6;
+        font-family: $ff-primary;
+        color: $col-primary;
+    }
+    .adminservice-btn {
+        font-size: $fs11;
+
+        svg {
+            width: 18px;
+            height: 18px;
+        }
+    }
+}
+.adminservice-table {
+    margin-top: 40px;
+    background: $other-color1;
+    padding: 25px;
+    border-radius: 6px;
+    border: 1px solid rgba($col-secondary, 0.15);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+    thead {
+        background: rgba(0, 0, 0, 0.03);
+
+    th {
+        text-align: left;
+        padding: 14px;
+        font-size: $fs11;
+        font-weight: $fw4;
+        color: $col-primary;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+    }
+  tbody {
+    tr {
+      transition: background 0.2s ease;
+
+      &:hover {
+        background: rgba(0, 0, 0, 0.02);
+      }
+
+      td {
+        padding: 14px;
+        font-size: $fs11;
+        border-top: 1px solid rgba($col-secondary, 0.15);
+        vertical-align: middle;
+        color: $col-secondary;
+      }
+    }
+  }
+.active {
+  color: green;
+  font-weight: 600;
+}
+
+.inactive {
+  color: red;
+  font-weight: 600;
+}
+  .action-btn {
+    display: flex;
+    gap: 10px;
+
+    button {
+        border: none;
+        background: transparent;
+        cursor: pointer;
+        padding: 4px 6px;
+        border-radius: 4px;
+        transition: all 0.3s ease;
+
+        svg {
+            width: 20px;
+            height: 20px;
+        }
+    }
+    .edit:hover {
+      background: rgba(0, 123, 255, 0.1);
+      color: #007bff;
+    }
+
+    .delete:hover {
+      background: rgba(220, 53, 69, 0.1);
+      color: #dc3545;
+    }
+  }
+}
+.delete-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+.delete-modal {
+  width: 400px;
+  background: $other-color1;
+  border-radius: 8px;
+  padding: 30px;
+
+  h3 {
+    font-size: $fs7;
+    font-family: $ff-primary;
+    color: $col-primary;
+    line-height: 1.6;
+    margin-bottom: 10px;
+  }
+
+  p {
+    font-size: $fs11;
+    font-family: $ff-secondary;
+    color: $col-secondary;
+    margin-bottom: 25px;
+  }
+}
+.modal-btns {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+}
+@media(max-width: 1024px) {
+  .adminservice-table table {
+    table-layout: fixed;
+  }
+}

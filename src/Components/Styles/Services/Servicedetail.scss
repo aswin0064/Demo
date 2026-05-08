@@ -1,0 +1,210 @@
+@use "../../Styles/Ui/Veriable.scss" as *;
+
+body {
+  background: #f4f1ec;
+  color: $col-primary;
+}
+
+.editorial-hero {
+  padding: 60px 80px;
+
+  h1 {
+    font-size: $fs3;
+    font-weight: $fw3;
+    line-height: 1.05;
+    font-family: $ff-primary;
+  }
+
+  p {
+    margin-top: 1rem;
+    font-size: $fs11;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: $col-secondary;
+  }
+}
+
+.featured-section {
+  padding: 20px 80px;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 3rem;
+  align-items: center;
+
+  img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 6px;
+  }
+
+  .featured-content {
+    .tag {
+      font-size: $fs12;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: $bg-secondary;
+    }
+
+    h2 {
+      font-size: $fs4;
+      font-weight: $fw3;
+      line-height: 1.2;
+      margin: 1rem 0;
+    }
+
+    p {
+      color: $col-secondary;
+      line-height: 1.7;
+      font-size: $fs11;
+      margin-bottom: 20px;
+    }
+  }
+}
+
+.insights {
+  padding: 80px 80px 40px;
+
+  h2 {
+    font-size: $fs7;
+    font-family: $ff-primary;
+  }
+}
+.insights-grid {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 3rem;
+  margin-top: 30px;
+}
+
+.article-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+}
+
+.article-card {
+  display: flex;
+  flex-direction: column;
+
+  img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 6px;
+  }
+
+  &_tag {
+    font-size: $fs12;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: $bg-secondary;
+    margin-top: 1rem;
+  }
+
+  h4 {
+    font-size: $fs8;
+    font-weight: $fw3;
+    margin: 0.5rem 0;
+    color: $col-primary;
+  }
+
+  p {
+    font-size: $fs11;
+    color: $col-secondary;
+    margin-bottom: 20px;
+  }
+}
+
+.service-sidebar {
+  border-left: 1px solid #e5e5e5;
+  padding-left: 2rem;
+
+  h5 {
+    font-size: $fs11;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    margin-bottom: 1.5rem;
+    color: $col-primary;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+
+    li {
+      margin-bottom: 1rem;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+
+      &:hover {
+        color: $bg-secondary;
+      }
+    }
+  }
+}
+
+.editorial-cta {
+  background: #0d0d0d;
+  color: $other-color1;
+  padding: 5rem 1.5rem;
+  text-align: center;
+  margin-top: 6rem;
+
+  &_tag {
+    font-size: $fs12;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: $bg-secondary;
+  }
+
+  h2 {
+    font-size: $fs4;
+    font-weight: $fw3;
+    margin: 1rem 0 2rem;
+  }
+
+  .cta-form {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    input {
+      padding: 15px 22px;
+      width: 260px;
+      border: none;
+      outline: none;
+      margin-right: 0.5rem;
+      border-radius: 4px;
+
+      &:focus {
+        border: 1px solid $bg-secondary;
+      }
+    }
+  }
+}
+
+@media (max-width: 1024px) {
+  .editorial-hero {
+    padding: 40px;
+  }
+  .featured-section {
+    padding: 40px;
+    grid-template-columns: 1fr;
+  }
+
+  .insights-grid {
+    padding: 40px;
+    grid-template-columns: 2fr 1fr;
+  }
+
+  .article-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    border-left: none;
+    padding-left: 0;
+  }
+}

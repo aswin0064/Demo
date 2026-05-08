@@ -1,0 +1,100 @@
+@use "../Ui/Veriable.scss" as *;
+
+.opportunities {
+  padding: 100px 80px;
+  background: #f8f6f2;
+}
+
+.opportunities-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 60px;
+
+  .small-title {
+    font-size: $fs12;
+    letter-spacing: 2px;
+    color: $bg-secondary;
+    margin-bottom: 10px;
+  }
+
+  h1 {
+    font-size: $fs4;
+    font-family: $ff-primary;
+    color: $col-primary;
+  }
+
+  .active-count {
+    text-align: right;
+
+    span {
+      font-size: $fs5;
+      color: $bg-secondary;
+      display: block;
+    }
+
+    p {
+      font-size: $fs12;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: $col-secondary;
+    }
+  }
+}
+
+.opportunities-list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.opportunities-item {
+  display: flex;
+  gap: 30px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid rgba($col-secondary, 0.15);
+  cursor: pointer;
+  transition: 0.3s ease;
+
+  &:hover {
+    transform: translateX(5px);
+  }
+
+  .number {
+    font-size: $fs8;
+    color: $bg-secondary;
+    min-width: 40px;
+  }
+
+  .content {
+    h3 {
+      font-size: $fs8;
+      margin-bottom: 5px;
+      color: $col-primary;
+      font-family: $ff-primary;
+    }
+
+    p {
+      font-size: $fs12;
+      letter-spacing: 1px;
+      color: $col-secondary;
+      text-transform: uppercase;
+      font-family: $ff-secondary;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .opportunities {
+    padding: 60px 20px;
+  }
+
+  .opportunities-header {
+    flex-direction: column;
+    gap: 20px;
+
+    h1 {
+      font-size: $fs6;
+    }
+  }
+}

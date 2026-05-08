@@ -1,0 +1,54 @@
+@use "../Ui/Veriable.scss" as *;
+
+.about-impact {
+  background: rgba($bg-secondary, 0.1);
+  color: $other-color1;
+  padding: 80px;
+
+  .impact-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    text-align: center;
+  }
+
+  .impact-card {
+    padding: 40px;
+    background: $other-color1;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+
+    h3 {
+      font-size: $fs5;
+      margin-bottom: 10px;
+      font-family: $ff-primary;
+      font-weight: $fw4;
+      letter-spacing: -0.3px;
+      color: $col-primary;
+    }
+
+    p {
+      font-size: $fs11;
+      color: $col-secondary;
+    }
+  }
+  .impact-highlight {
+    background: $bg-primary;
+    color: $other-color1;
+    border-radius: 6px;
+    padding: 40px;
+
+    h3 {
+      font-size: $fs5;
+      margin-bottom: 10px;
+      font-family: $ff-primary;
+      font-weight: $fw4;
+      letter-spacing: -0.3px;
+    }
+
+    p {
+      font-size: $fs11;
+      color: rgba($other-color1, 0.85);
+    }
+  }
+}

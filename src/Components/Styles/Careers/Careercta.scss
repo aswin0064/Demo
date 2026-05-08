@@ -1,0 +1,21 @@
+@use "../Ui/Veriable.scss" as *;
+
+.career-cta {
+  padding: 120px 80px;
+  text-align: center;
+  background: rgba($col-secondary, 0.1);
+
+  h2 {
+    font-size: $fs4;
+    font-family: $ff-primary;
+    color: $col-primary;
+    margin-bottom: 20px;
+  }
+  p {
+    font-size: $fs11;
+    color: $col-secondary;
+    line-height: 1.6;
+    font-family: $ff-secondary;
+    margin-bottom: 20px;
+  }
+}

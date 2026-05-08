@@ -1,0 +1,66 @@
+@use "../Ui/Veriable.scss" as *;
+
+.about-team {
+  padding: 100px 80px;
+
+  h2 {
+    font-size: $fs5;
+    position: relative;
+    display: inline-block;
+    margin-bottom: 15px;
+  }
+  h2::after {
+    content: "";
+    width: 80px;
+    height: 3px;
+    background: $bg-secondary;
+    display: block;
+    margin-top: 10px;
+  }
+
+  .team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-top: 30px;
+  }
+  .team-card {
+    transition: all 0.3s ease;
+
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+    }
+  }
+  .team-card1 {
+    margin-top: 40px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+    }
+  }
+
+  img {
+    width: 100%;
+    border-radius: 6px;
+  }
+  h4 {
+    font-size: $fs7;
+    font-family: $ff-primary;
+    font-weight: $fw4;
+    letter-spacing: -0.3px;
+    line-height: 1.6;
+    margin: 15px 0 10px;
+  }
+
+  p {
+    font-size: $fs11;
+    color: $col-secondary;
+    text-align: justify;
+    margin-top: 2px;
+    line-height: 0.5;
+  }
+}

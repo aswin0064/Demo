@@ -1,0 +1,108 @@
+@use "../Ui/Veriable.scss" as *;
+
+.fellowship {
+  background: #000;
+  padding: 100px 80px;
+}
+
+.fellowship-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.fellowship-image {
+  position: relative;
+
+  img {
+    width: 100%;
+    height: auto;
+    filter: grayscale(100%);
+    border-radius: 6px;
+    object-fit: cover;
+    transition: all 0.3s ease;
+  }
+
+  .quote-box {
+    position: absolute;
+    bottom: -40px;
+    left: 40px;
+    background: $bg-secondary;
+    color: $col-primary;
+    padding: 25px 40px;
+    font-style: italic;
+    font-size: $fs9;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+  }
+  &:hover {
+    img {
+        transform: scale(1.01);
+    }
+    .quote-box {
+        box-shadow: 0 2px 8px rgba($bg-secondary, 0.5);
+    }
+  }
+}
+
+.fellowship-content {
+
+  .small_title {
+    font-size: $fs12;
+    letter-spacing: 3px;
+    color: $bg-secondary;
+    margin-bottom: 20px;
+  }
+
+  h2 {
+    font-size: $fs4;
+    margin-bottom: 25px;
+    color: $other-color1;
+  }
+
+  .description {
+    font-size: $fs11;
+    line-height: 1.8;
+    color: rgba($other-color1, 0.8);
+    font-family: $ff-secondary;
+    margin-bottom: 30px;
+    text-align: justify;
+  }
+
+  .features {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+
+    li {
+      margin-bottom: 12px;
+      font-size: $fs11;
+      position: relative;
+      padding-left: 25px;
+      color: $other-color1;
+
+      &::before {
+        content: "*";
+        position: absolute;
+        left: 0;
+        color: $bg-secondary;
+      }
+    }
+  }
+}
+
+@media (max-width: 900px) {
+  .fellowship-container {
+    grid-template-columns: 1fr;
+  }
+
+  .fellowship-image .quote-box {
+    position: static;
+    margin-top: 20px;
+  }
+
+  .fellowship-content h2 {
+    font-size: $fs6;
+  }
+}

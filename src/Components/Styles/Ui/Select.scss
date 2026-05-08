@@ -1,0 +1,38 @@
+@use "./Veriable.scss" as *;
+
+.select-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.select {
+  width: 100%;
+  border-radius: 4px;
+  border: 1px solid rgba($col-primary, 0.1);
+  outline: none;
+  transition: all 0.2s ease;
+  background: $other-color1;
+  padding: 0 12px;
+  height: 40px;
+  font-size: $fs11;
+  color: $col-primary;
+  appearance: none;
+}
+
+.select--primary {
+  border: 1px solid rgba($col-primary, 0.1);
+}
+
+.select__icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  transition: transform 0.2s ease;
+  pointer-events: none;
+}
+
+select:focus + .select__icon {
+  transform: translateY(-50%) rotate(180deg);
+}

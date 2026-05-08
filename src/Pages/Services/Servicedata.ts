@@ -1,0 +1,403 @@
+// src/Pages/Services/Servicedata.ts
+import test3 from "../../assets/test3.webp"
+import test4 from "../../assets/test4.webp"
+import test5 from "../../assets/test5.webp"
+import test6 from "../../assets/test6.webp"
+import test7 from "../../assets/test7.webp"
+import test8 from "../../assets/test8.webp"
+import test9 from "../../assets/test9.webp"
+
+export interface Service {
+  id: string;
+  category: string;
+  title: string;
+  shortDesc: string;
+  fullDesc: string;
+  image: string;
+  points: string[];
+}
+
+// cycle through your 7 images across 27 services
+const imgs = [test3, test4, test5, test6, test7, test8, test9];
+const img = (i: number) => imgs[i % imgs.length];
+
+export const services: Service[] = [
+  {
+    id: "arbitration",
+    category: "Dispute Resolution",
+    title: "Arbitration",
+    shortDesc: "Domestic & international arbitration proceedings.",
+    fullDesc: "We represent clients in complex domestic and international arbitration forums including ICC, SIAC, and DIAC. Our team combines procedural expertise with deep substantive knowledge to deliver effective dispute resolution outside the courts.",
+    image: img(0),
+    points: [
+      "ICC, SIAC & DIAC arbitration proceedings",
+      "Emergency arbitration and interim relief",
+      "Enforcement of domestic and foreign arbitral awards",
+      "Drafting and negotiating arbitration clauses",
+    ],
+  },
+  {
+    id: "asset-management",
+    category: "Finance",
+    title: "Asset Management",
+    shortDesc: "Legal advisory for asset structuring & fund management.",
+    fullDesc: "We advise asset managers, fund houses, and institutional investors on fund structuring, regulatory compliance, and portfolio-level legal risk across equity, debt, and alternative asset classes.",
+    image: img(1),
+    points: [
+      "Fund structuring and AIF registration advisory",
+      "Portfolio company legal due diligence",
+      "SEBI and RBI compliance for asset managers",
+      "Exit structuring and secondary transactions",
+    ],
+  },
+  {
+    id: "banking-finance-law",
+    category: "Finance",
+    title: "Banking and Finance Law",
+    shortDesc: "Structured finance, lending & RBI regulatory compliance.",
+    fullDesc: "We advise banks, NBFCs, and borrowers on structured finance transactions, loan documentation, security creation, and RBI regulatory compliance across retail and wholesale banking.",
+    image: img(2),
+    points: [
+      "Loan and security documentation",
+      "SARFAESI proceedings and debt recovery",
+      "RBI regulatory compliance advisory",
+      "Project finance and structured lending",
+    ],
+  },
+  {
+    id: "business-law",
+    category: "Corporate",
+    title: "Business Law",
+    shortDesc: "End-to-end legal support for business operations.",
+    fullDesc: "From incorporation to day-to-day commercial contracts, we provide comprehensive business law advisory that keeps your enterprise legally sound and commercially agile.",
+    image: img(3),
+    points: [
+      "Commercial contract drafting and negotiation",
+      "Business structuring and entity formation",
+      "Vendor and supplier agreement management",
+      "Joint venture and partnership documentation",
+    ],
+  },
+  {
+    id: "civil-rights",
+    category: "Rights & Constitution",
+    title: "Civil Rights",
+    shortDesc: "Protection of fundamental and civil rights through law.",
+    fullDesc: "We represent individuals and groups whose civil rights have been violated — including unlawful detention, discrimination, and denial of constitutional entitlements — before courts and tribunals.",
+    image: img(4),
+    points: [
+      "Unlawful detention and habeas corpus petitions",
+      "Anti-discrimination litigation",
+      "Right to information and transparency enforcement",
+      "Civil rights advisory for NGOs and advocacy groups",
+    ],
+  },
+  {
+    id: "constitution",
+    category: "Rights & Constitution",
+    title: "Constitutional Law",
+    shortDesc: "Writ petitions, constitutional challenges & PIL.",
+    fullDesc: "Our constitutional law practice spans writ jurisdiction, fundamental rights enforcement, and challenges to legislation before High Courts and the Supreme Court of India.",
+    image: img(5),
+    points: [
+      "Writ petitions under Articles 226 and 32",
+      "Fundamental rights enforcement",
+      "Legislative and executive action challenges",
+      "Constitutional advisory for government and institutions",
+    ],
+  },
+  {
+    id: "corporate-governance",
+    category: "Corporate",
+    title: "Corporate Governance",
+    shortDesc: "Board advisory, compliance & regulatory structuring.",
+    fullDesc: "Our corporate governance practice advises boards and senior management on fiduciary duties, regulatory obligations, and best practices to ensure long-term organizational integrity.",
+    image: img(6),
+    points: [
+      "Board constitution and committee advisory",
+      "SEBI and MCA compliance frameworks",
+      "Corporate restructuring and M&A advisory",
+      "Regulatory risk assessment and mitigation",
+    ],
+  },
+  {
+    id: "counselling",
+    category: "Advisory",
+    title: "Legal Counselling",
+    shortDesc: "Strategic legal advice for individuals and businesses.",
+    fullDesc: "We provide clear, actionable legal counselling — helping clients understand their rights, assess risks, and make informed decisions before disputes arise.",
+    image: img(0),
+    points: [
+      "Pre-litigation legal risk assessment",
+      "Contract and document review advisory",
+      "Regulatory query and compliance counselling",
+      "One-on-one senior counsel consultation sessions",
+    ],
+  },
+  {
+    id: "divorce-family-law",
+    category: "Family & Personal",
+    title: "Divorce and Family Law",
+    shortDesc: "Divorce, custody, maintenance & matrimonial disputes.",
+    fullDesc: "We handle sensitive matrimonial matters with discretion and expertise — covering contested and mutual divorces, child custody, maintenance, and matrimonial property disputes.",
+    image: img(1),
+    points: [
+      "Contested and mutual consent divorce proceedings",
+      "Child custody and visitation rights",
+      "Maintenance and alimony advisory",
+      "Matrimonial property and asset division",
+    ],
+  },
+  {
+    id: "divorce-cases",
+    category: "Family & Personal",
+    title: "Divorce Cases",
+    shortDesc: "Specialized representation in complex divorce litigation.",
+    fullDesc: "Our dedicated divorce litigation team handles high-conflict cases, NRI divorce proceedings, and multi-jurisdictional matrimonial disputes with sensitivity and strategic precision.",
+    image: img(2),
+    points: [
+      "High-conflict and contested divorce representation",
+      "NRI and cross-border divorce proceedings",
+      "Domestic violence and protection order applications",
+      "Post-divorce modification and enforcement",
+    ],
+  },
+  {
+    id: "due-diligence",
+    category: "Corporate",
+    title: "Due Diligence",
+    shortDesc: "Legal due diligence for transactions & investments.",
+    fullDesc: "We conduct thorough legal due diligence for M&A transactions, private equity investments, and real estate acquisitions — identifying risks and structuring appropriate protections.",
+    image: img(3),
+    points: [
+      "Corporate and title due diligence",
+      "Regulatory and litigation risk mapping",
+      "Red flag reports and risk mitigation advisory",
+      "Post-diligence transaction structuring",
+    ],
+  },
+  {
+    id: "emerging-markets",
+    category: "Corporate",
+    title: "Emerging Markets",
+    shortDesc: "Legal advisory for cross-border & frontier market deals.",
+    fullDesc: "We advise investors and businesses entering high-growth emerging markets — navigating complex regulatory environments, foreign investment rules, and cross-border transaction structuring.",
+    image: img(4),
+    points: [
+      "Foreign direct investment (FDI) structuring",
+      "Cross-border joint venture and partnership advisory",
+      "Emerging market regulatory compliance",
+      "Political risk and sovereign dispute advisory",
+    ],
+  },
+  {
+    id: "environmental-law",
+    category: "Regulatory",
+    title: "Environmental Law",
+    shortDesc: "NGT representation, clearances & ESG compliance.",
+    fullDesc: "Our environment law team handles National Green Tribunal (NGT) litigation, environmental clearance applications, and ESG-related regulatory compliance for industries and developers.",
+    image: img(5),
+    points: [
+      "NGT litigation and appeals",
+      "Environmental Impact Assessment (EIA) advisory",
+      "Pollution control board compliance",
+      "ESG regulatory framework advisory",
+    ],
+  },
+  {
+    id: "family-counseling",
+    category: "Family & Personal",
+    title: "Family Counseling",
+    shortDesc: "Mediation-led resolution for family & matrimonial disputes.",
+    fullDesc: "We combine legal expertise with mediation to help families resolve disputes amicably — minimizing conflict, protecting children's interests, and reaching durable agreements.",
+    image: img(6),
+    points: [
+      "Family mediation and dispute resolution",
+      "Parenting plans and custody agreements",
+      "Elder care and guardianship advisory",
+      "Succession and inheritance dispute mediation",
+    ],
+  },
+  {
+    id: "human-rights-law",
+    category: "Rights & Constitution",
+    title: "Human Rights Law",
+    shortDesc: "Advocacy & litigation for human rights protection.",
+    fullDesc: "We represent victims of human rights violations before courts, commissions, and international bodies — pursuing accountability and systemic change through strategic litigation.",
+    image: img(0),
+    points: [
+      "Human rights commission complaints and proceedings",
+      "Custodial violence and state accountability cases",
+      "Rights of marginalized communities litigation",
+      "International human rights advisory and reporting",
+    ],
+  },
+  {
+    id: "immigration-law",
+    category: "Family & Personal",
+    title: "Immigration Law",
+    shortDesc: "Visas, OCI, work permits & immigration disputes.",
+    fullDesc: "We assist individuals and corporations with Indian and international immigration matters — including business visas, OCI applications, work permits, and expatriate advisory.",
+    image: img(1),
+    points: [
+      "Business and employment visa advisory",
+      "OCI and PIO card applications",
+      "Work permit and expatriate compliance",
+      "Immigration litigation and appeal representation",
+    ],
+  },
+  {
+    id: "information-technology",
+    category: "Regulatory",
+    title: "Information Technology",
+    shortDesc: "IT Act compliance, data privacy & cyber law advisory.",
+    fullDesc: "We advise technology companies and digital businesses on IT Act compliance, data protection, cybersecurity frameworks, and digital commerce regulations under Indian law.",
+    image: img(2),
+    points: [
+      "IT Act and DPDP Act compliance advisory",
+      "Cybercrime investigation and litigation support",
+      "Technology contracts and SaaS agreements",
+      "Data breach response and regulatory filings",
+    ],
+  },
+  {
+    id: "insurance-laws",
+    category: "Finance",
+    title: "Insurance Laws",
+    shortDesc: "Insurance claims, disputes & IRDAI regulatory advisory.",
+    fullDesc: "We represent insurers, reinsurers, and policyholders in insurance disputes, regulatory proceedings before IRDAI, and complex claims litigation across life, health, and general insurance.",
+    image: img(3),
+    points: [
+      "Insurance claim disputes and litigation",
+      "IRDAI regulatory compliance advisory",
+      "Reinsurance contract review and disputes",
+      "Insurance product structuring advisory",
+    ],
+  },
+  {
+    id: "intellectual-property",
+    category: "IP & Technology",
+    title: "Intellectual Property",
+    shortDesc: "IP protection, enforcement & portfolio management.",
+    fullDesc: "We protect your innovations, brands, and creative works through comprehensive IP strategy — from registration to enforcement and cross-border portfolio management.",
+    image: img(4),
+    points: [
+      "Trademark and patent registration",
+      "IP infringement litigation and cease & desist",
+      "Licensing and technology transfer agreements",
+      "Cross-border IP portfolio management",
+    ],
+  },
+  {
+    id: "labour-law",
+    category: "Employment",
+    title: "Labour Law",
+    shortDesc: "Employment advisory & industrial dispute handling.",
+    fullDesc: "We advise employers and employees on the full spectrum of labour law — from employment contracts and HR policy to industrial disputes and tribunal representation.",
+    image: img(5),
+    points: [
+      "Employment contract drafting and review",
+      "Industrial dispute resolution and conciliation",
+      "Labour tribunal and court representation",
+      "HR policy compliance and advisory",
+    ],
+  },
+  {
+    id: "legal-counselling",
+    category: "Advisory",
+    title: "Legal Counselling",
+    shortDesc: "Personalized legal guidance across practice areas.",
+    fullDesc: "Our senior counsel provide focused, personalized legal counselling sessions — cutting through complexity to give clients clear direction on their legal rights and options.",
+    image: img(6),
+    points: [
+      "Individual and corporate legal advisory sessions",
+      "Document review and legal opinion drafting",
+      "Proactive legal health checks for businesses",
+      "Retainer-based ongoing counsel access",
+    ],
+  },
+  {
+    id: "litigations",
+    category: "Dispute Resolution",
+    title: "Litigations",
+    shortDesc: "Strategic courtroom representation across all courts.",
+    fullDesc: "From trial courts to the Supreme Court of India, our litigators bring precision and strategy to every brief — handling civil, commercial, constitutional, and writ matters.",
+    image: img(0),
+    points: [
+      "Civil and commercial dispute litigation",
+      "Constitutional and writ petitions",
+      "Interim injunctions and urgent relief",
+      "Appellate representation across all tiers",
+    ],
+  },
+  {
+    id: "motor-vehicle-cases",
+    category: "Dispute Resolution",
+    title: "Motor Vehicle Cases",
+    shortDesc: "Accident claims, MACT proceedings & insurance disputes.",
+    fullDesc: "We represent accident victims and insurers in Motor Accident Claims Tribunal (MACT) proceedings — securing fair compensation and resolving insurance liability disputes efficiently.",
+    image: img(1),
+    points: [
+      "MACT claim filing and representation",
+      "Third-party insurance dispute resolution",
+      "Hit-and-run and untraced vehicle compensation claims",
+      "Appeal proceedings before High Courts",
+    ],
+  },
+  {
+    id: "public-interest-litigation",
+    category: "Rights & Constitution",
+    title: "Public Interest Litigation",
+    shortDesc: "PIL filing & representation for systemic legal change.",
+    fullDesc: "We draft and argue Public Interest Litigations before High Courts and the Supreme Court — challenging governance failures, environmental violations, and systemic rights abuses.",
+    image: img(2),
+    points: [
+      "PIL drafting and filing before High Court & Supreme Court",
+      "Environmental and governance PILs",
+      "Rights-based litigation for marginalized communities",
+      "Intervenor representation in landmark PILs",
+    ],
+  },
+  {
+    id: "surrogacy",
+    category: "Family & Personal",
+    title: "Surrogacy",
+    shortDesc: "Surrogacy agreements, ART Act compliance & parentage.",
+    fullDesc: "We guide intended parents and surrogates through the legal framework governing surrogacy in India — including ART Act compliance, surrogacy agreements, and parentage establishment.",
+    image: img(3),
+    points: [
+      "Surrogacy agreement drafting and review",
+      "ART Act and surrogacy board compliance",
+      "Parentage and birth certificate legal advisory",
+      "Cross-border surrogacy and immigration support",
+    ],
+  },
+  {
+    id: "tax-laws",
+    category: "Taxation",
+    title: "Tax Laws",
+    shortDesc: "Corporate tax advisory & regulatory compliance.",
+    fullDesc: "Our tax practice covers direct and indirect taxation, GST structuring, transfer pricing, and representation before tax authorities and appellate tribunals.",
+    image: img(4),
+    points: [
+      "Corporate direct and indirect tax advisory",
+      "GST compliance and structuring",
+      "Transfer pricing documentation and disputes",
+      "Representation before ITAT and High Courts",
+    ],
+  },
+  {
+    id: "workmen-compensation",
+    category: "Employment",
+    title: "Workmen Compensation",
+    shortDesc: "Workplace injury claims & compensation tribunal representation.",
+    fullDesc: "We represent injured workers and employers in Workmen Compensation Act proceedings — ensuring fair compensation determinations and defending against fraudulent claims.",
+    image: img(5),
+    points: [
+      "Workmen Compensation Act claim filing",
+      "Commissioner proceedings and representation",
+      "Employer liability assessment and advisory",
+      "Workplace injury documentation and evidence support",
+    ],
+  },
+];

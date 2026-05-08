@@ -1,0 +1,101 @@
+@use "../Ui/Veriable.scss" as *;
+
+.adminlogin {
+    height: 100vh;
+    background: linear-gradient(
+      90deg,
+      rgba(11, 28, 45, 0.95) 0%,
+      rgba(11, 28, 45, 0.85) 40%,
+      rgba(11, 28, 45, 0.4) 65%,
+      rgba(11, 28, 45, 0.1) 100%
+    ),
+    url("../../../assets/aboutbanner.webp") center/cover;
+    display: flex;
+    align-items: center;
+    padding: 0 80px;
+    color: $other-color1;
+}
+.adminlogin-box {
+    background: $other-color1;
+    height: 65vh;
+    width: 450px;
+    padding: 20px 30px;
+    border-radius: 8px;
+}
+.adminlogin-content {
+    margin: 20px auto;
+    text-align: center;
+
+    h2 {
+        color: $col-primary;
+        font-size: $fs7;
+        font-family: $ff-primary;
+    }
+    p {
+        color: $col-secondary;
+        font-size: $fs11;
+        line-height: 1.6;
+        margin-top: 10px;
+    }
+}
+.adminlogin-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 30px;
+
+    label {
+        font-size: $fs11;
+        color: $col-primary;
+        font-weight: $fw4;
+        line-height: 2;
+    }
+    .input-wrapper {
+        position: relative;
+    }
+    .password-toggle {
+        position: absolute;
+        right: 10px;
+        background: transparent;
+        border: none;
+        outline: none;
+        color: $col-secondary;
+
+        svg {
+            width: 20px;
+            height: 20px;
+        }
+    }
+    .form-input {
+        width: 100%;
+        padding: 10px 14px;
+        border: 1px solid rgba($col-primary, 0.1);
+        border-radius: 6px;
+        transition: 0.3s ease;
+
+    &:focus {
+        border-color: $bg-secondary;
+        outline: none;
+       }
+
+    &--error {
+        border-color: #e11d48;
+        background-color: #ffe4e6;
+       }
+    }
+    .error-text {
+        color: #e11d48;
+        font-size: $fs11;
+        margin-top: 4px;
+        margin-bottom: 0;
+    }
+    .login-error-text {
+        color: #e11d48;
+        font-size: $fs11;
+        margin-top: 4px;
+        margin-bottom: 0;
+    }
+    .form-btn {
+        margin-top: 15px;
+    }
+}

@@ -1,0 +1,178 @@
+@use "./Veriable.scss" as *;
+
+.footer {
+  background: linear-gradient(
+    to bottom,
+    #f4f1ec 0%,
+    #ece7df 100%
+  );
+  padding: 70px 80px 30px;
+  font-family: $ff-secondary;
+  border-top: 4px solid $bg-secondary;
+
+  &__container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+  }
+
+  &__col {
+    h4 {
+      font-family: $ff-primary;
+      font-size: $fs9;
+      margin-bottom: 20px;
+      color: $col-primary;
+      position: relative;
+      display: inline-block;
+    }
+
+    h4::after {
+      content: "";
+      width: 40px;
+      height: 2px;
+      background: $bg-secondary;
+      display: block;
+      margin-top: 8px;
+    }
+
+    h5 {
+      font-size: $fs11;
+      margin-bottom: 15px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: $col-secondary;
+    }
+
+    p {
+      font-size: $fs11;
+      color: $col-secondary;
+      line-height: 1.6;
+      color: $col-secondary;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      position: relative;
+      transition: 0.3s ease;
+
+      li {
+        font-size: $fs11;
+        margin-bottom: 8px;
+        color: $col-secondary;
+        cursor: pointer;
+        position: relative;
+        transition: 0.3s ease;
+
+        &:hover {
+          color: $col-primary;
+        }
+        &::after {
+          content: "";
+          position: absolute;
+          left: 0;
+          bottom: -3px;
+          width: 0%;
+          height: 1px;
+          background: $bg-secondary;
+          transition: 0.3s ease;
+        }
+        &:hover {
+          color: $col-primary;
+        }
+
+        &:hover::after {
+          width: 40%;
+        }
+      }
+    }
+    a {
+      font-size: $fs11;
+      text-decoration: none;
+      margin-bottom: 8px;
+      color: $col-secondary;
+      cursor: pointer;
+      position: relative;
+      transition: 0.3s ease;
+
+      &:hover {
+        color: $col-primary;
+      }
+      &::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -3px;
+        width: 0%;
+        height: 1px;
+        background: $bg-secondary;
+        transition: 0.3s ease;
+      }
+      &:hover {
+        color: $col-primary;
+      }
+
+      &:hover::after {
+        width: 100%;
+      }
+    }
+  }
+
+  &__social {
+    margin-top: 10px;
+    display: flex;
+    gap: 15px;
+    
+    a {
+      text-decoration: none;
+      font-size: $fs10;
+
+    svg {
+      cursor: pointer;
+      color: $col-secondary;
+      padding: 8px;
+      border-radius: 50%;
+      background: rgba(0,0,0,0.05);
+      transition: 0.3s ease;
+      width: 40px;
+      height: 40px;
+
+      &:hover {
+        color: $col-primary;
+      }
+    }
+  }
+  }
+
+  &__bottom {
+    width: 100%;
+    margin: 40px 0 0 ;
+    padding-top: 20px;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: $fs12;
+    font-family: $ff-secondary;
+    color: $col-secondary;
+  }
+}
+
+@media (max-width: 1024px) {
+  .footer__container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer__bottom {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer__container {
+    grid-template-columns: 1fr;
+  }
+}

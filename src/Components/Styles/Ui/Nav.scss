@@ -1,0 +1,209 @@
+@use "./Veriable.scss" as *;
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 80px;
+    background: $other-color1;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-sizing: border-box;
+    backdrop-filter: blur(4px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: $fs6;
+    line-height: 1px;
+    font-weight: $fw5;
+    color: $col-primary;
+}
+.mobile-toggle {
+  display: none;
+}
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.nav-right1 {
+  display: none;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+.nav-links a {
+    position: relative;
+    margin-right: 15px;
+    text-decoration: none;
+    color: $col-secondary;
+    font-size: $fs11;
+    font-weight: $fw4;
+    transition: all 0.3s ease;
+}
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: $bg-secondary; 
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: $bg-secondary;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+.dropdown {
+  position: relative;
+  cursor: pointer;
+
+  .dropdown-title {
+    font-size: $fs11;
+    font-weight: $fw4;
+    color: $col-secondary;
+    transition: all 0.3s ease;
+    background: transparent;
+    cursor: pointer;
+    border: none;
+
+
+    &:hover {
+      color: $col-primary;
+    }
+  }
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  width: 500px;
+  background: $other-color1;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: 0.3s ease;
+  z-index: 1000;
+}
+
+.dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.dropdown-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+
+  a {
+    font-size: $fs11;
+    color: $col-secondary;
+    transition: 0.3s;
+    cursor: pointer;
+    font-weight: $fw3;
+
+    &:hover {
+      color: $bg-secondary;
+      transform: translateX(4px);
+    }
+  }
+}
+@media (max-width: 1024px) {
+
+  .navbar {
+    padding: 20px 40px;
+  }
+
+  .mobile-toggle {
+    display: block;
+    cursor: pointer;
+    font-size: $fs8;
+    color: $col-primary;
+    background: transparent;
+    border: none;
+  }
+
+  .nav-right {
+    display: none;
+  }
+
+  .nav-right1 {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background: $other-color1;
+    padding: 0 40px;
+    display: none;
+    flex-direction: column;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    max-height: 70vh;
+    overflow-y: auto;
+  }
+
+  .nav-right1.active {
+    display: flex;
+  }
+
+  .nav-links1 {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  .dropdown-title {
+    font-size: $fs11;
+    font-weight: $fw4;
+    color: $col-secondary;
+    transition: all 0.3s ease;
+    font-weight: $fw3;
+
+    &:hover {
+      color: $bg-secondary;
+      transform: translateX(4px);
+    }
+  }
+  .nav-links1 a {
+    font-size: $fs11;
+    padding: 8px 0;
+    text-decoration: none;
+    font-weight: $fw3;
+    color: $col-secondary;
+    font-family: $ff-secondary;
+    transition: all 0.3s ease;
+
+    &:hover {
+      color: $bg-secondary;
+      transform: translateX(4px);
+    }
+  }
+
+  .dropdown-menu {
+    position: static;
+    width: 100%;
+    padding: 10px 0;
+    box-shadow: none;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+
+  .dropdown-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,129 @@
+@use "../Ui/Veriable.scss" as *;
+
+.admincontact {
+  h2 {
+    font-size: $fs6;
+    font-family: $ff-primary;
+    color: $col-primary;
+    margin-bottom: 40px;
+  }
+}
+
+.admincontact-table {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table-head,
+.table-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr 120px 120px;
+  padding: 1rem;
+  align-items: center;
+}
+
+.table-head {
+  background: $other-color1;
+  font-size: $fs10;
+  font-weight: $fw5;
+  color: $col-primary;
+}
+
+.table-row {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+
+  .message {
+    font-size: $fs11;
+    color: $col-secondary;
+  }
+
+  .read {
+    color: limegreen;
+  }
+
+  .unread {
+    color: orange;
+  }
+
+  .actions {
+    display: flex;
+    gap: 10px;
+
+    button {
+      border: none;
+      padding: 6px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .view {
+      background: rgba(#3b82f6, 0.15);
+      color: #3b82f6;
+    }
+
+    .delete {
+      background: rgba(red, 0.15);
+      color: red;
+    }
+  }
+}
+.contact-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.contact-modal {
+  background: $other-color1;
+  width: 450px;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  position: relative;
+
+  h3 {
+    margin-bottom: 20px;
+    font-size: $fs7;
+    font-family: $ff-primary;
+    color: $col-primary;
+  }
+
+  p {
+    margin-bottom: 12px;
+    font-size: $fs11;
+    font-family: $ff-secondary;
+    color: $col-secondary;
+    line-height: 1.6;
+
+    strong {
+      color: $col-primary;
+      font-size: $fs10;
+      font-family: $ff-primary;
+    }
+  }
+}
+.contact-modal-btn {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+@media(max-width: 1024px) {
+  .table-row {
+    .message {
+      display: -webkit-box;
+      -webkit-line-clamp: 1;
+      line-clamp: 1;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      margin-right: 15px;
+    }
+  }
+}
+@media(max-width: 768px) {
+
+}

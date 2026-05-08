@@ -1,0 +1,57 @@
+@use "./Veriable.scss" as *;
+
+.input-wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 100%;
+}
+
+.input {
+  width: 100%;
+  border: 1px solid rgba($col-primary, 0.1);
+  border-radius: 4px;
+  outline: none;
+  transition: all 0.2s ease;
+  background: $other-color1;
+  padding: 8px 12px;
+  height: 40px;
+  font-size: $fs11;
+  color: $col-primary;
+
+  &:focus {
+    border: 1px solid $bg-secondary;
+  }
+
+  &:disabled {
+    background-color: #f3f4f6;
+    cursor: not-allowed;
+    opacity: 0.7;
+  }
+}
+
+.input--primary {
+  border: 1px solid rgba($col-primary, 0.1);
+}
+
+.input--icon {
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
+.input__icon {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: $col-primary;
+  pointer-events: none;
+}
+
+.input__icon--start {
+  left: 10px;
+}
+
+.input__icon--end {
+  right: 10px;
+}

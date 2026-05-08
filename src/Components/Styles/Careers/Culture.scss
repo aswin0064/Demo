@@ -1,0 +1,130 @@
+@use "../Ui/Veriable.scss" as *;
+
+.culture {
+  background: #f8f6f2;
+  padding: 100px 80px;
+}
+
+.culture-header {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 70px;
+
+  h2 {
+    font-size: $fs4;
+    margin-bottom: 15px;
+    font-family: $ff-primary;
+    color: $col-primary;
+  }
+
+  p {
+    font-size: $fs11;
+    font-family: $ff-secondary;
+    color: $col-secondary;
+    line-height: 1.6;
+  }
+}
+
+.culture-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 40px;
+}
+
+.grid-item {
+  position: relative;
+  background: $other-color1;
+}
+
+.large-image img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.overlay-text {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: $other-color1;
+  font-size: $fs8;
+  font-family: $ff-primary;
+}
+
+.overlay-text.right {
+  right: 20px;
+  left: auto;
+}
+
+.text-card {
+  padding: 40px;
+  background: rgba($col-secondary, 0.1);
+  border-radius: 6px;
+
+  h3 {
+    font-size: $fs7;
+    font-family: $ff-primary;
+    color: $col-primary;
+    margin-bottom: 15px;
+  }
+
+  p {
+    font-size: $fs11;
+    line-height: 1.6;
+    color: $col-secondary;
+    font-family: $ff-secondary;
+    margin-bottom: 20px;
+  }
+
+  .avatars {
+    display: flex;
+    gap: 10px;
+
+    img {
+      border-radius: 50%;
+    }
+  }
+}
+
+.small-text {
+  padding: 40px;
+
+  .icon {
+    font-size: $fs7;
+    color: $bg-secondary;
+  }
+
+  h4 {
+    margin: 15px 0;
+    font-size: $fs9;
+    color: $col-primary;
+    font-family: $ff-primary;
+  }
+
+  p {
+    font-size: $fs11;
+    color: $col-secondary;
+    line-height: 1.6;
+    text-align: justify;
+    font-family: $ff-secondary;
+  }
+}
+
+.small-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+@media (max-width: 900px) {
+  .culture {
+    padding: 60px 20px;
+  }
+
+  .culture-grid {
+    grid-template-columns: 1fr;
+  }
+}

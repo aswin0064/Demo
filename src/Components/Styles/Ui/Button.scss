@@ -1,0 +1,85 @@
+@use "./Veriable.scss" as *;
+@use "sass:color";
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.btn--primary {
+  background: $bg-primary; 
+  color: $other-color1;
+
+  &:hover {
+    background: rgba($bg-primary, 0.85);
+    color: $other-color1;
+  }
+}
+.btn--default {
+  color: rgba($other-color1, 0.9);
+
+  &:hover {
+    background: color.adjust($bg-primary, $lightness: 5%);
+  }
+}
+.btn--outline {
+  background: transparent;
+  border: 1px solid rgba($other-color1, 0.8);
+  color: rgba($other-color1, 0.9);
+
+  &:hover {
+    background: rgba($other-color1, 0.1);
+    color: $other-color1;
+  }
+}
+.btn--secondary {
+  background: $bg-secondary;
+  color: $col-primary;
+
+  &:hover {
+    background: rgba($bg-secondary, 0.8);
+  }
+}
+.btn--ghost {
+  background: $other-color1;
+  color: $col-primary;
+
+  &:hover {
+    background: $bg-secondary;
+    color: $other-color1;
+  }
+}
+.btn--destructive {
+  background: rgba($bg-primary, 0.15);
+  color: $col-primary;
+
+  &:hover {
+    background: rgba($bg-primary, 0.45);
+    color: $other-color1;
+  }
+}
+.btn--size-default {
+  padding: 10px 18px;
+  font-size: $fs10;
+  font-weight: $fw4;
+}
+
+.btn--size-sm {
+  padding: 6px 14px;
+  font-size: $fs11;
+}
+
+.btn--size-lg {
+  padding: 14px 24px;
+  font-size: $fs9;
+}
+
+.btn--size-icon {
+  padding: 8px;
+}

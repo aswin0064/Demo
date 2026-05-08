@@ -1,0 +1,163 @@
+@use "../Ui/Veriable.scss" as *;
+
+.container {
+  padding: 40px 80px;
+}
+
+.blog-hero {
+  background: #f3f1ed;
+
+  h1 {
+    font-family: $ff-primary;
+    font-size: $fs3;
+    font-weight: $fw5;
+    color: $col-primary;
+  }
+
+  p {
+    max-width: 600px;
+    margin-top: 20px;
+    line-height: 1.6;
+    font-size: $fs11;
+    font-family: $ff-secondary;
+    text-align: justify;
+    color: $col-secondary;
+  }
+}
+
+.featured {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 60px;
+
+  img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 6px;
+  }
+
+  h2 {
+    font-family: $ff-primary;
+    font-size: $fs6;
+    margin-top: 20px;
+    color: $col-primary;
+  }
+  p {
+    margin-top: 20px;
+    font-size: $fs11;
+    font-family: $ff-secondary;
+    line-height: 1.6;
+    text-align: justify;
+    color: $col-secondary;
+  }
+}
+
+.blog-sidebar {
+
+  .subscribe-box {
+    background: $bg-primary;
+    color: white;
+    padding: 30px;
+    border-radius: 6px;
+    margin-top: 20px;
+    
+    h4 {
+      font-size: $fs7;
+      color: $other-color1;
+    }
+    p {
+      font-size: $fs11;
+      color: rgba($other-color1, 0.8);
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+    .btn {
+      display: inline-flex;
+      width: 100%;
+      margin-top: 10px;
+    }
+  }
+}
+
+.latest {
+  h3 {
+    font-family: $ff-primary;
+    margin-bottom: 40px;
+    font-size: $fs7;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+
+.blog-card {
+  transition: all 0.3s ease;
+
+  img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+  }
+
+  h4 {
+    margin-top: 15px;
+    font-family: $ff-primary;
+    font-size: $fs8;
+    color: $col-primary;
+  }
+
+  span {
+    display: block;
+    font-size: $fs12;
+    color: $col-secondary;
+    font-family: $ff-secondary;
+    margin-top: 10px;
+  }
+  &:hover {
+    transform: translateY(-4px);
+
+    img {
+      transform: scale(1.01);
+    }
+  }
+}
+
+.membership {
+  background: $bg-primary;
+  color: $other-color1;
+  text-align: center;
+  padding: 100px 80px;
+
+  h2 {
+    font-family: $ff-primary;
+    font-size: $fs4;
+    margin-bottom: 20px;
+  }
+  p {
+    font-size: $fs11;
+    color: rgba($other-color1, 0.8);
+    font-family: $ff-secondary;
+    line-height: 1.6;
+  }
+
+  .join {
+    margin: 20px auto;
+    width: 300px;
+
+    .membership-input {
+      width: 300px;
+      margin: 10px auto;
+    }
+    .btn1 {
+      display: inline-flex;
+      align-items: center;
+      width: 100%;
+    }
+  }
+}

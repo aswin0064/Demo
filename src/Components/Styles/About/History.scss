@@ -1,0 +1,49 @@
+@use "../Ui/Veriable.scss" as *;
+
+.about-history {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  padding: 100px 80px;
+
+  img {
+    width: 100%;
+    border-radius: 6px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    object-fit: cover;
+  }
+
+  h2 {
+    font-size: $fs5;
+    position: relative;
+    display: inline-block;
+    margin-bottom: 15px;
+  }
+  h2::after {
+    content: "";
+    width: 60px;
+    height: 3px;
+    background: $bg-secondary;
+    display: block;
+    margin-top: 10px;
+  }
+
+  p {
+    font-size: $fs11;
+    color: $col-secondary;
+    line-height: 1.7;
+    text-align: justify;
+    font-family: $ff-secondary;
+    margin-top: 20px;
+  }
+
+
+  .quote-box {
+    font-size: $fs10;
+    margin-top: 20px;
+    padding: 20px;
+    background: rgba($bg-secondary, 0.15);
+    font-style: italic;
+    border-radius: 6px;
+  }
+}

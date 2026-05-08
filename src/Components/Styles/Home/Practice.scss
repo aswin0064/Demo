@@ -1,0 +1,150 @@
+@use "../Ui/Veriable.scss" as *;
+
+.practice {
+  padding: 80px 80px;
+  background: $other-color3;
+
+  .practice-container {
+    width: 100%;
+  }
+
+  &__title {
+    font-size: $fs3;
+    position: relative;
+    display: inline-block;
+    margin-bottom: 15px;
+    font-family: $ff-primary;
+  }
+  .practice__title::after {
+    content: "";
+    width: 60px;
+    height: 3px;
+    background: $bg-secondary;
+    display: block;
+    margin-top: 10px;
+  }
+
+  &__subtitle {
+    font-size: $fs11;
+    color: $col-secondary;
+    max-width: 520px;
+    margin-bottom: 50px;
+    line-height: 1.7;
+    text-align: justify;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+}
+
+.practice-card {
+  background: $other-color1;
+  padding: 40px 35px;
+  border-radius: 6px;
+  position: relative;
+  min-height: 180px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  will-change: transform;
+  border-left: 3px solid transparent;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: transform 0.6s ease,
+            opacity 0.6s ease,
+            box-shadow 0.3s ease,
+            border 0.3s ease;
+
+  &__id {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: $fs11;
+    color: inherit;
+    opacity: 0.7;
+  }
+
+  h3 {
+    font-size: $fs7;
+    margin-bottom: 10px;
+    font-family: $ff-primary;
+    font-weight: $fw4;
+    letter-spacing: -0.3px;
+  }
+
+  p {
+    font-size: $fs11;
+    color: $col-secondary;
+    text-align: justify;
+    line-height: 1.7;
+    font-family: $ff-secondary;
+    margin-top: 20px;
+  }
+
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+    border-left: 3px solid $bg-secondary;
+  }
+
+  &--dark {
+    background: $bg-primary;
+    color: $other-color1;
+    border-left: 3px solid $bg-secondary;
+
+    h3 {
+      color: $other-color1;
+    } 
+
+    p {
+      color: rgba($other-color1, 0.85);
+    }
+  }
+}
+.practice.show .practice-card {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: calc(var(--i) * 0.12s);
+}
+.practice.show .practice-card:nth-child(1) { transition-delay: 0.1s; }
+.practice.show .practice-card:nth-child(2) { transition-delay: 0.2s; }
+.practice.show .practice-card:nth-child(3) { transition-delay: 0.3s; }
+.practice.show .practice-card:nth-child(4) { transition-delay: 0.4s; }
+.practice.show .practice-card:nth-child(5) { transition-delay: 0.5s; }
+
+.practice-card::after {
+  content: "View →";
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  position: absolute;
+  bottom: 20px;
+  right: 30px;
+  opacity: 0;
+  transition: 0.3s ease;
+}
+
+.practice-card:hover::after {
+  opacity: 1;
+  right: 20px;
+}
+
+.practice-card--dark::after {
+  color: $bg-secondary;
+}
+@media (max-width: 1024px) {
+  .practice {
+    padding: 40px;
+  }
+  .practice__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .practice__grid {
+    grid-template-columns: 1fr;
+  }
+}

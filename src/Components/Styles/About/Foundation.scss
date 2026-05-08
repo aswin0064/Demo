@@ -1,0 +1,71 @@
+@use "../Ui/Veriable.scss" as *;
+
+.foundation-values {
+  padding: 100px 80px;
+  background: rgba($bg-secondary, 0.1);
+  text-align: center;
+
+  h2 {
+    font-size: $fs3;
+    margin-bottom: 15px;
+    font-family: $ff-primary;
+    text-align: center;
+  }
+  h2::after {
+    content: "";
+    width: 80px;
+    height: 3px;
+    background: $bg-secondary;
+    display: block;
+    margin: 15px auto 0;
+  }
+  .values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+  }
+  .value-card {
+    padding: 40px;
+    background: $other-color1;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+
+    h3 {
+      font-size: $fs7;
+      margin-bottom: 10px;
+      font-family: $ff-primary;
+      font-weight: $fw4;
+      letter-spacing: -0.3px;
+    }
+
+    p {
+      font-size: $fs11;
+      color: $col-secondary;
+      line-height: 1.7;
+      font-family: $ff-secondary;
+      margin-top: 20px;
+    }
+  }
+
+  .highlight {
+    background: $bg-primary;
+    color: $other-color1;
+
+    h3 {
+      font-size: $fs7;
+      margin-bottom: 10px;
+      font-family: $ff-primary;
+      font-weight: $fw4;
+      letter-spacing: -0.3px;
+    }
+
+    p {
+      font-size: $fs11;
+      color: rgba($other-color1, 0.85);
+      line-height: 1.7;
+      font-family: $ff-secondary;
+      margin-top: 20px;
+    }
+  }
+}

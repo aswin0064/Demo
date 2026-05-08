@@ -1,0 +1,49 @@
+@use "../Ui/Veriable.scss" as *;
+
+.about-future {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  padding: 100px 80px;
+  
+  h2 {
+    font-size: $fs5;
+    position: relative;
+    display: inline-block;
+    margin-bottom: 15px;
+  }
+  h2::after {
+    content: "";
+    width: 80px;
+    height: 3px;
+    background: $bg-secondary;
+    display: block;
+    margin-top: 10px;
+  }
+  p {
+    font-size: $fs11;
+    color: $col-secondary;
+    line-height: 1.7;
+    text-align: justify;
+    font-family: $ff-secondary;
+    max-width: 500px;
+    margin-top: 20px;
+  }
+  .future-right {
+    display: flex;
+    gap: 20px;
+
+    img {
+      width: 48%;
+      border-radius: 6px;
+      object-fit: cover;
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    }
+    img:first-child {
+      margin-top: 40px; 
+    }
+    img:last-child {
+      margin-bottom: 40px; 
+    }
+  }
+}

@@ -1,0 +1,86 @@
+@use "../Ui/Veriable.scss" as *;
+
+.hero {
+    height: 100vh;
+    background: linear-gradient(
+      90deg,
+      rgba(11, 28, 45, 0.95) 0%,
+      rgba(11, 28, 45, 0.85) 40%,
+      rgba(11, 28, 45, 0.4) 65%,
+      rgba(11, 28, 45, 0.1) 100%
+    ),
+    url("../../../assets/herobanner.webp") center/cover;
+    display: flex;
+    align-items: center;
+    padding: 0 80px;
+    color: $other-color1;
+    animation: zoomBg 15s ease-in-out infinite alternate;
+    will-change: transform;
+}
+@keyframes zoomBg {
+  from { background-size: 100%; }
+  to { background-size: 110%; }
+}
+.hero-content {
+    max-width: 520px;
+    margin-top: -40px;
+    animation: fadeUp 1s ease forwards;
+    opacity: 0;
+    animation-delay: 0.3s;
+}
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.hero-tag {
+  color: $bg-secondary;
+  font-weight: $fw4;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+.hero h1 {
+    font-family: $ff-primary;
+    font-size: clamp(36px, 5vw, 56px);
+    margin: 20px 0 25px;
+    line-height: 1.2;
+    font-weight: $fw5;
+}
+
+.inside {
+    text-shadow: 0 0 20px rgba($bg-secondary, 0.3);
+    color: $bg-secondary; 
+}
+
+.subtitle {
+    color: rgba($other-color1, 0.85);
+    margin-bottom: 35px;
+    font-size: clamp(14px, 1.2vw, 16px);
+    line-height: 1.7;
+}
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+@media (max-width: 1024px) {
+  .hero {
+    padding: 40px;
+  }
+} 
+@media(max-width: 768px) {
+  .hero {
+    padding: 20px;
+  }
+  .hero-buttons {
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+}
